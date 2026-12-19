@@ -1,0 +1,12 @@
+{
+  "intro": "home",
+  "reference": "requirements",
+  "legacy": "upgrade",
+  "security": "setup",
+  "emergency": "recovery",
+  "disaster": "recovery",
+  "known-issues": "troubleshooting",
+  "tests": "checkup",
+  "error-catalog": "troubleshooting",
+  "changelog": "upgrade"
+}

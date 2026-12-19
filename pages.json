@@ -1,104 +1,92 @@
 [
   {
     "id": "home",
-    "title": "نمای کلی",
+    "title": "معرفی",
     "group": "شروع",
     "file": "content/home.md"
   },
   {
-    "id": "intro",
-    "title": "معرفی و شروع سریع",
+    "id": "requirements",
+    "title": "پیش‌نیازها",
     "group": "شروع",
-    "file": "content/intro.md"
+    "file": "content/requirements.md"
   },
   {
     "id": "install",
-    "title": "نصب و راه‌اندازی",
-    "group": "شروع",
+    "title": "نصب تک‌خطی",
+    "group": "نصب و اتصال",
     "file": "content/install.md"
   },
   {
+    "id": "manual",
+    "title": "نصب دستی",
+    "group": "نصب و اتصال",
+    "file": "content/manual.md"
+  },
+  {
+    "id": "setup",
+    "title": "مدیر و ورود",
+    "group": "نصب و اتصال",
+    "file": "content/setup.md"
+  },
+  {
+    "id": "telegram",
+    "title": "تلگرام و Mini App",
+    "group": "نصب و اتصال",
+    "file": "content/telegram.md"
+  },
+  {
+    "id": "products",
+    "title": "محصولات و انبار",
+    "group": "استفاده از ربات",
+    "file": "content/products.md"
+  },
+  {
+    "id": "orders",
+    "title": "سفارش و پرداخت",
+    "group": "استفاده از ربات",
+    "file": "content/orders.md"
+  },
+  {
+    "id": "customers",
+    "title": "مشتریان و پشتیبانی",
+    "group": "استفاده از ربات",
+    "file": "content/customers.md"
+  },
+  {
     "id": "menu",
-    "title": "راهنمای منوها",
-    "group": "راهنمای کاربری",
+    "title": "تنظیمات ربات",
+    "group": "استفاده از ربات",
     "file": "content/menu.md"
   },
   {
-    "id": "checkup",
-    "title": "چکاپ و سلامت ربات",
-    "group": "راهنمای کاربری",
-    "file": "content/checkup.md"
-  },
-  {
-    "id": "reference",
-    "title": "مرجع فنی",
-    "group": "مرجع فنی",
-    "file": "content/reference.md"
-  },
-  {
-    "id": "legacy",
-    "title": "ورود اطلاعات قدیمی",
-    "group": "مدیریت داده",
-    "file": "content/legacy.md"
-  },
-  {
-    "id": "recovery",
-    "title": "پشتیبان‌گیری و بازیابی",
-    "group": "عملیات و نگهداری",
-    "file": "content/recovery.md"
-  },
-  {
-    "id": "emergency",
-    "title": "بازیابی اضطراری",
-    "group": "عملیات و نگهداری",
-    "file": "content/emergency.md"
-  },
-  {
-    "id": "disaster",
-    "title": "برنامه بازیابی بحران",
-    "group": "عملیات و نگهداری",
-    "file": "content/disaster.md"
-  },
-  {
     "id": "maintenance",
-    "title": "نگهداری پیشگیرانه",
-    "group": "عملیات و نگهداری",
+    "title": "سرویس‌ها و لاگ",
+    "group": "نگهداری",
     "file": "content/maintenance.md"
   },
   {
+    "id": "checkup",
+    "title": "چکاپ ربات",
+    "group": "نگهداری",
+    "file": "content/checkup.md"
+  },
+  {
+    "id": "recovery",
+    "title": "پشتیبان و بازیابی",
+    "group": "نگهداری",
+    "file": "content/recovery.md"
+  },
+  {
+    "id": "upgrade",
+    "title": "ارتقا",
+    "group": "نگهداری",
+    "file": "content/upgrade.md"
+  },
+  {
     "id": "troubleshooting",
-    "title": "عیب‌یابی",
-    "group": "عیب‌یابی",
+    "title": "خطاهای رایج",
+    "group": "رفع مشکل",
     "file": "content/troubleshooting.md"
-  },
-  {
-    "id": "error-catalog",
-    "title": "فهرست جامع خطاها",
-    "group": "عیب‌یابی",
-    "file": "content/error-catalog.md"
-  },
-  {
-    "id": "security",
-    "title": "امنیت",
-    "group": "عملیات و نگهداری",
-    "file": "content/security.md"
-  },
-  {
-    "id": "known-issues",
-    "title": "محدودیت‌ها و موارد شناخته‌شده",
-    "group": "درباره نسخه",
-    "file": "content/known-issues.md"
-  },
-  {
-    "id": "changelog",
-    "title": "تغییرات نسخه",
-    "group": "درباره نسخه",
-    "file": "content/changelog.md"
-  },
-  {
-    "id": "tests",
-    "title": "گزارش آزمون‌ها",
-    "group": "درباره نسخه",
-    "file": "content/tests.md"
   }
 ]

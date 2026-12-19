@@ -1,79 +1,48 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827">
-  <meta name="description" content="مستندات فارسی V2Gaf نسخه 2.3.0">
-  <title>مستندات V2Gaf 2.3.0</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>راهنمای فارسی V2Gaf</title>
+<meta name="description" content="از نصب V2Gaf و اتصال تلگرام تا مدیریت سفارش، وضعیت پردازشگر و بازیابی فروشگاه">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/NotoSansArabic-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('v2-docs-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){document.documentElement.dataset.theme='light'}</script>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/data.js" defer></script>
+<script src="assets/app.js" defer></script>
 </head>
 <body>
-  <div class="app-shell">
-    <header class="topbar">
-      <button class="icon-btn mobile-menu" id="menuToggle" aria-label="باز کردن منو">☰</button>
-      <a class="brand" href="#/home" aria-label="صفحه اصلی">
-        <span class="brand-mark">V</span>
-        <span><b>V2Gaf</b><small>مستندات نسخه 2.3.0</small></span>
-      </a>
-      <div class="top-actions">
-        <label class="search-wrap">
-          <span>⌕</span>
-          <input id="searchInput" type="search" placeholder="جست‌وجو در مستندات..." autocomplete="off">
-          <kbd>Ctrl K</kbd>
-        </label>
-        <button class="icon-btn" id="themeToggle" aria-label="تغییر پوسته" title="تغییر پوسته">◐</button>
-        <a class="github-link" href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
-      </div>
-    </header>
-
-    <div class="layout">
-      <aside class="sidebar" id="sidebar">
-        <div class="sidebar-top">
-          <div class="version-chip"><span class="pulse"></span> نسخه 2.3.0 <span class="stable">ارزیابی فنی</span></div>
-        </div>
-        <nav id="sideNav" aria-label="فهرست مستندات"></nav>
-        <div class="sidebar-foot">
-          <span>ساخته‌شده برای V2Gaf</span>
-          <span class="muted">راهنمای فارسی</span>
-        </div>
-      </aside>
-
-      <main class="main">
-        <div class="content-wrap">
-          <div class="breadcrumbs" id="breadcrumbs">مستندات <span>/</span> نمای کلی</div>
-          <article id="article" class="article">
-            <div class="loading"><span class="spinner"></span> در حال بارگذاری مستندات…</div>
-          </article>
-          <div class="page-nav" id="pageNav"></div>
-          <footer class="footer">
-            <span>V2Gaf 2.3.0 · مستندات فارسی</span>
-            <span>محتوا بر اساس فایل‌های همراه بسته تهیه شده است.</span>
-          </footer>
-        </div>
-      </main>
-      <aside class="toc" id="toc">
-        <div class="toc-title">در این صفحه</div>
-        <div id="tocLinks"></div>
-      </aside>
-    </div>
-    <div class="search-overlay" id="searchOverlay" hidden>
-      <div class="search-panel">
-        <div class="search-panel-head">
-          <b>جست‌وجو در مستندات</b>
-          <button class="icon-btn" id="closeSearch" aria-label="بستن">×</button>
-        </div>
-        <input id="modalSearch" type="search" placeholder="عبارت مورد نظر را بنویسید…">
-        <div id="searchResults" class="search-results"><p class="muted">برای جست‌وجو شروع به تایپ کنید.</p></div>
-        <div class="search-hint">برای بستن، کلید Esc را بزنید.</div>
-      </div>
-    </div>
-    <div class="mobile-scrim" id="scrim"></div>
-  </div>
-  <script src="https://cdn.jsdelivr.net/npm/markdown-it@14.1.0/dist/markdown-it.min.js"></script>
-  <script src="assets/app.js"></script>
-</body>
-</html>
+<a class="skip" href="#page" id="skip">رفتن به مطلب</a>
+<div class="layout">
+<aside id="rail" aria-label="راهنمای فارسی">
+<a class="brand" href="#/home"><img src="assets/mark.svg" width="38" height="38" alt=""><b dir="ltr">V2Gaf</b><span dir="ltr">2.3.0</span></a>
+<button id="search" class="searchbutton"><i data-icon="search"></i>جست‌وجو در راهنما<kbd dir="ltr">Ctrl K</kbd></button>
+<nav id="navigation" aria-label="صفحات مستندات"></nav>
+<a class="repo" href="https://github.com/mahtiver/V2Gaf-Source"><i data-icon="git"></i>مخزن گیت‌هاب<i data-icon="external"></i></a>
+</aside>
+<button id="shade" hidden aria-label="بستن فهرست"></button>
+<main>
+<header>
+<button id="toggle" aria-expanded="false" aria-controls="rail" aria-label="نمایش فهرست"><i data-icon="menu"></i></button>
+<span class="mobileBrand" dir="ltr">V2Gaf</span>
+<div id="crumb"></div>
+<div class="actions">
+<button id="fast" aria-label="جست‌وجو"><i data-icon="search"></i></button>
+<a class="releases" href="https://github.com/mahtiver/V2Gaf-Source/releases">نسخه‌ها<i data-icon="external"></i></a>
+<button id="theme" aria-label="تغییر پوسته"></button>
+</div>
+</header>
+<div class="reader">
+<article id="page" tabindex="-1"></article>
+<nav id="outline" aria-label="در این صفحه"></nav>
+</div>
+</main>
+</div>
+<dialog id="find" aria-label="جست‌وجو در مستندات">
+<form method="dialog"><i data-icon="search"></i><input id="query" placeholder="نام صفحه، کد خطا یا بخشی از متن…" autocomplete="off" aria-label="عبارت جست‌وجو"><button aria-label="بستن جست‌وجو">Esc</button></form>
+<div id="matches" aria-live="polite"></div>
+</dialog>
+<div id="notice" role="status" hidden></div>
+<noscript>برای جست‌وجو و مشاهدهٔ راهنما جاوااسکریپت را فعال کنید. <a href="content/install.md">راهنمای نصب</a></noscript>
+</body></html>
