@@ -1,0 +1,104 @@
+[
+  {
+    "id": "home",
+    "title": "نمای کلی",
+    "group": "شروع",
+    "file": "content/home.md"
+  },
+  {
+    "id": "intro",
+    "title": "معرفی و شروع سریع",
+    "group": "شروع",
+    "file": "content/intro.md"
+  },
+  {
+    "id": "install",
+    "title": "نصب و راه‌اندازی",
+    "group": "شروع",
+    "file": "content/install.md"
+  },
+  {
+    "id": "menu",
+    "title": "راهنمای منوها",
+    "group": "راهنمای کاربری",
+    "file": "content/menu.md"
+  },
+  {
+    "id": "checkup",
+    "title": "چکاپ و سلامت ربات",
+    "group": "راهنمای کاربری",
+    "file": "content/checkup.md"
+  },
+  {
+    "id": "reference",
+    "title": "مرجع فنی",
+    "group": "مرجع فنی",
+    "file": "content/reference.md"
+  },
+  {
+    "id": "legacy",
+    "title": "ورود اطلاعات قدیمی",
+    "group": "مدیریت داده",
+    "file": "content/legacy.md"
+  },
+  {
+    "id": "recovery",
+    "title": "پشتیبان‌گیری و بازیابی",
+    "group": "عملیات و نگهداری",
+    "file": "content/recovery.md"
+  },
+  {
+    "id": "emergency",
+    "title": "بازیابی اضطراری",
+    "group": "عملیات و نگهداری",
+    "file": "content/emergency.md"
+  },
+  {
+    "id": "disaster",
+    "title": "برنامه بازیابی بحران",
+    "group": "عملیات و نگهداری",
+    "file": "content/disaster.md"
+  },
+  {
+    "id": "maintenance",
+    "title": "نگهداری پیشگیرانه",
+    "group": "عملیات و نگهداری",
+    "file": "content/maintenance.md"
+  },
+  {
+    "id": "troubleshooting",
+    "title": "عیب‌یابی",
+    "group": "عیب‌یابی",
+    "file": "content/troubleshooting.md"
+  },
+  {
+    "id": "error-catalog",
+    "title": "فهرست جامع خطاها",
+    "group": "عیب‌یابی",
+    "file": "content/error-catalog.md"
+  },
+  {
+    "id": "security",
+    "title": "امنیت",
+    "group": "عملیات و نگهداری",
+    "file": "content/security.md"
+  },
+  {
+    "id": "known-issues",
+    "title": "محدودیت‌ها و موارد شناخته‌شده",
+    "group": "درباره نسخه",
+    "file": "content/known-issues.md"
+  },
+  {
+    "id": "changelog",
+    "title": "تغییرات نسخه",
+    "group": "درباره نسخه",
+    "file": "content/changelog.md"
+  },
+  {
+    "id": "tests",
+    "title": "گزارش آزمون‌ها",
+    "group": "درباره نسخه",
+    "file": "content/tests.md"
+  }
+]
