@@ -1,0 +1,7 @@
+V2Gaf 2.3.0
+Original Python, JavaScript and CSS implementation, licensed under GNU GPL v3.0 only. See LICENSE.
+Behavior reference: Faoxima 1.3.5 by Mmd-Amir and contributors.
+https://github.com/Mmd-Amir/Faoxima (GPL-3.0)
+The PHP distribution and its vendor directory are not included. Static inventories refer to source paths, handler identifiers and interface keys only.
+Noto Sans Arabic Regular and Bold are distributed under the SIL Open Font License. See docs/NOTO-LICENSE.txt.
+Runtime distributions are installed separately. See docs/DEPENDENCIES.csv and the respective installed license files. System libqrencode4 is optional (LGPL). The Telegram Web App script is loaded from Telegram only for Mini App sessions. Product and service names belong to their respective owners.
